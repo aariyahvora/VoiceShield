@@ -14,3 +14,5 @@ automated sliding hardware trigger.
 
 – Technology Used: Technology Used: Python, TensorFlow, PyTorch, HuggingFace Transformers, Whisper API,
 React Native.
+
+**Full source code is currently private pending patent examination; the official Indian Patent Journal publication extract (App. No. 202621075384 A) and system architecture overview are included in this repository**
